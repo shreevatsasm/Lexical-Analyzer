@@ -1,0 +1,9 @@
+#include <stdio.h>
+
+int main()
+{
+    int a = 10;
+    float b = 2.5;
+    a = a + 5;
+    return 0;
+}
